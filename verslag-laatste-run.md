@@ -1,22 +1,45 @@
 # Verslag nachtelijke update
 
-Gedraaid op: 2026-12-05 11:00 UTC, periode (indiening): 2026-10-21 t/m 2026-12-05
-In de app: 3962 moties
-Opgehaald: 757 moties (met of zonder uitslag)
-Nieuw met uitslag: 19
+Gedraaid op: 2026-12-06 10:41 UTC, periode (indiening): 2026-02-22 t/m 2026-12-06 (diepe controle)
+In de app: 3969 moties
+Opgehaald: 4718 moties (met of zonder uitslag)
+Nieuw met uitslag: 36
 
 ## Resultaat
-Toegevoegd aan de app: **7** moties
-Weggelaten voor controle: **12**
+Toegevoegd aan de app: **1** moties
+Weggelaten voor controle: **35**
+- 19637-3643: download is geen geldige PDF
+- 21501-20-2460: download is geen geldige PDF
+- 21501-32-1843: download is geen geldige PDF
+- 29544-1335: download is geen geldige PDF
+- 31289-622: download is geen geldige PDF
+- 31293-894: download is geen geldige PDF
 - 31936-1320: download is geen geldige PDF
+- 32849-320: download is geen geldige PDF
+- 36945-XVI-17: download is geen geldige PDF
 - 37020-V-29: download is geen geldige PDF
 - 37020-VIII-104: download is geen geldige PDF
+- 37020-X-36: download is geen geldige PDF
+- 37020-X-56: download is geen geldige PDF
+- 37020-X-79: download is geen geldige PDF
 - 37020-XIII-78: download is geen geldige PDF
 - 37020-XIV-51: download is geen geldige PDF
 - 37020-XIV-91: download is geen geldige PDF
 - 37020-XVI-94: download is geen geldige PDF
+- 37020-XVII-5: download is geen geldige PDF
 - 37020-XVII-71: download is geen geldige PDF
+- 19637-3611: geen herkenbaar begin of slot in de PDF
+- 19637-3666: indiener niet betrouwbaar te bepalen: De voorzitter:, Deze motie is voorgesteld door de leden Verm
+- 21501-08-1048: uitslag klopt niet met de stemmen (de bron is tegenstrijdig)
 - 21501-33-1256: uitslag klopt niet met de stemmen (de bron is tegenstrijdig)
+- 24077-561: uitslag klopt niet met de stemmen (de bron is tegenstrijdig)
+- 27858-762: geen herkenbaar begin of slot in de PDF
+- 31409-504: geen herkenbaar begin of slot in de PDF
+- 36933-36: geen herkenbaar begin of slot in de PDF
 - 37020-XIV-17: geen herkenbaar begin of slot in de PDF
 - 37020-XIV-80: uitslag klopt niet met de stemmen (de bron is tegenstrijdig)
 - 37020-XIV-81: uitslag klopt niet met de stemmen (de bron is tegenstrijdig)
+- 37020-XVI-42: fractie JA21 stemde verdeeld (hoofdelijk), handmatig bepalen
+- 37020-XVI-60: fractie JA21 stemde verdeeld (hoofdelijk), handmatig bepalen
+- 37020-XVI-66: fractie JA21 stemde verdeeld (hoofdelijk), handmatig bepalen
+- 37020-XVII-12: indiener niet betrouwbaar te bepalen: De voorzitter:, Deze motie is voorgesteld door het lid Hooge
