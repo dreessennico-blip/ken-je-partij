@@ -1,14 +1,12 @@
 # Verslag nachtelijke update
 
-Gedraaid op: 2026-12-09 15:15 UTC, periode (indiening): 2026-10-25 t/m 2026-12-09
-In de app: 3971 moties
-
-**Dagen die niet zijn opgehaald:** 2026-10-25 (ophalen mislukt: https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Zaak?$filt)
-Opgehaald: 852 moties (met of zonder uitslag)
-Nieuw met uitslag: 116
+Gedraaid op: 2026-12-10 17:06 UTC, periode (indiening): 2026-10-26 t/m 2026-12-10
+In de app: 4070 moties
+Opgehaald: 889 moties (met of zonder uitslag)
+Nieuw met uitslag: 21
 
 ## Resultaat
-Toegevoegd aan de app: **99** moties
+Toegevoegd aan de app: **4** moties
 Weggelaten voor controle: **17**
 - 31936-1320: download is geen geldige PDF
 - 37020-V-29: download is geen geldige PDF
