@@ -1,32 +1,13 @@
 # Verslag nachtelijke update
 
-Gedraaid op: 2026-12-11 18:31 UTC, periode (indiening): 2026-10-27 t/m 2026-12-11
-In de app: 4074 moties
-Opgehaald: 897 moties (met of zonder uitslag)
-Nieuw met uitslag: 82
+Gedraaid op: 2026-12-12 17:09 UTC, periode (indiening): 2026-10-28 t/m 2026-12-12
+In de app: 4119 moties
+Opgehaald: 886 moties (met of zonder uitslag)
+Nieuw met uitslag: 36
 
 ## Resultaat
-Toegevoegd aan de app: **45** moties
-Weggelaten voor controle: **37**
-- 21501-02-3516: download is geen geldige PDF
-- 21501-02-3517: download is geen geldige PDF
-- 21501-02-3518: download is geen geldige PDF
-- 21501-02-3519: download is geen geldige PDF
-- 21501-02-3520: download is geen geldige PDF
-- 21501-02-3521: download is geen geldige PDF
-- 21501-02-3522: download is geen geldige PDF
-- 21501-02-3523: download is geen geldige PDF
-- 21501-02-3524: download is geen geldige PDF
-- 21501-02-3525: download is geen geldige PDF
-- 21501-32-1864: download is geen geldige PDF
-- 21501-32-1865: download is geen geldige PDF
-- 21501-32-1866: download is geen geldige PDF
-- 21501-32-1867: download is geen geldige PDF
-- 21501-32-1868: download is geen geldige PDF
-- 21501-32-1869: download is geen geldige PDF
-- 21501-32-1870: download is geen geldige PDF
-- 21501-32-1871: download is geen geldige PDF
-- 31936-1320: download is geen geldige PDF
+Toegevoegd aan de app: **18** moties
+Weggelaten voor controle: **18**
 - 37020-V-29: download is geen geldige PDF
 - 37020-VI-131: download is geen geldige PDF
 - 37020-VI-133: download is geen geldige PDF
