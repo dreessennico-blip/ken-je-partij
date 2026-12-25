@@ -1,8 +1,8 @@
 # Verslag nachtelijke update
 
-Gedraaid op: 2026-12-24 09:08 UTC, periode (indiening): 2026-11-09 t/m 2026-12-24
+Gedraaid op: 2026-12-25 09:19 UTC, periode (indiening): 2026-11-10 t/m 2026-12-25
 In de app: 4309 moties
-Opgehaald: 799 moties (met of zonder uitslag)
+Opgehaald: 741 moties (met of zonder uitslag)
 Nieuw met uitslag: 20
 
 ## Resultaat
